@@ -16,12 +16,12 @@ Una vez completada la instalación, puede verificar su instalación de Django ej
 * [web-django](https://docs.djangoproject.com/en/4.0/topics/install/#installing-official-release) 
 * [ventajas y desventajas django](https://www.ilimit.com/blog/flask-vs-django/)
 
-<h2>Framework : Laravel</h2>
-<p>Laravel es uno de los frameworks más utilizados y de mayor comunidad 
+# Framework para PHP
+## Laravel
+Laravel es uno de los frameworks más utilizados y de mayor comunidad 
 en el mundo de Internet. Laravel pone énfasis en la calidad del código, 
-la facilidad de mantenimiento y escalabilidad, lo que permite realizar 
-proyectos desde pequeños a grandes o muy grandes.</p>
-
+la facilidad de mantenimiento y escalabilidad, lo que permite ejecutar 
+proyectos desde pequeños a grandes o muy grandes.
 
 Ventajas | Desventajas
 -- | --
@@ -58,28 +58,19 @@ datos corresponde a una clase PHP (modelo) que interactúa con ella.</p>
 <a id="user-content-documentación-oficial" class="anchor" href="https://github.com/PlataformasWeb-P-AA2022/taller09-BryanRODriguez22/wiki/Framework-de-Desarrollo-de-lenguajes-de-programaci%C3%B3n---PHP#documentaci%C3%B3n-oficial" aria-hidden="true"><svg class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"></svg></a></h3><h3>Documentación Oficial</h3>
 <p><a href="https://github.com/PlataformasWeb-P-AA2022/taller09-BryanRODriguez22/wiki/www.apachefriends.org/index.html">XAMPP </a>
 <a href="https://getcomposer.org/download/" rel="nofollow">Composer </a>
-<a href="https://laravel.com/docs/9.x" rel="nofollow">Laravel </a></p>Framework : Laravel
+<a href="https://laravel.com/docs/9.x" rel="nofollow">Laravel </a></p>
 
-Laravel es uno de los frameworks más utilizados y de mayor comunidad en el mundo de Internet. Laravel pone énfasis en la calidad del código, la facilidad de mantenimiento y escalabilidad, lo que permite realizar proyectos desde pequeños a grandes o muy grandes.
-Ventajas 	Desventajas
-Cuenta con un sistema de migraciones 	La instalación se hace mediante Composer
-Utiliza un sistema ORM muy potente 	Está pensado para las últimas versiones de PHP
-Comunidad extremadamente activa 	La curva de aprendizaje es más lenta
-ORM utilizado : Eloquent
+# Frameworks para JavaScript:
+## React:
 
-Eloquent es el ORM de laravel que implementa el patrón de arquitectura Active Record. Eso significa que cada tabla en la base de datos corresponde a una clase PHP (modelo) que interactúa con ella.
-Instalación de Laravel en Windows
 
-    Instalar el xampp.exe obtenido de la [Pagina Oficial - XAMPP](https://www.apachefriends.org/index.html)
+Ventajas | Desventajas
+-- | --
+DOM Virtual. | No existe un estándar de desarrollo.
+Combinado con ES6/7. | Requiere tiempo para dominarlo.
+Gran nivel de flexibilidad. |  
+        
+### ORM: Redux-ORM
+    Instalación: se lo puede instalar utilizando el sistema de gestión de paquetes de Node Js npm con el siguiente comando: npx create react app (nombreapp)
+### Documentación Oficial: https://es.reactjs.org/docs/getting-started.html
 
-    Instalar composer.exe que se puede descargar desde la [Pagina oficial - Composer](https://getcomposer.org/download/).
-
-    Al finalizar la instalación de composer, iniciamos un CMD donde verificaremos la versión de php y el composer.
-
-    php -v
-
-    composer -version
-
-    Un vez ubicados en la ruta correspondiente, crearemos un proyecto de Lavarel con el siguiente comando.
-
-    composer create-project laravel/laravel nombre_del_proyecto --prefer-dist
