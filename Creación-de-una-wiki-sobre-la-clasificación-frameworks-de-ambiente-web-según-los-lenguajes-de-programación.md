@@ -1,9 +1,9 @@
-## Frameworks para Python
-### Django:
+# Frameworks para Python
+## Django:
 Django es lo que se conoce como un framework “full stack” para Python con el cual se pueden abordar todo tipo de proyectos en este lenguaje como el desarrollo web escalable y de alta calidad.
 Se trata del entorno de desarrollo de Python más popular, ya que permite un desarrollo ágil al encargarse de manejar los controladores.
 
-Ventajas | Desventajas
+### Ventajas | Desventajas
 -- | --
 Cuenta con un sistema de autentificación de usuarios. | complejo cuando se trabaja con sockets.
 Manejo de versiones que permite una distribución simple de actualizaciones. | difícil a la hora de realizar API Rest
