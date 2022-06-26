@@ -83,7 +83,3 @@ Instalación de Laravel en Windows
     Un vez ubicados en la ruta correspondiente, crearemos un proyecto de Lavarel con el siguiente comando.
 
     composer create-project laravel/laravel nombre_del_proyecto --prefer-dist
-
-Documentación Oficial
-
-[XAMPP ](https://github.com/PlataformasWeb-P-AA2022/taller09-BryanRODriguez22/wiki/www.apachefriends.org/index.html)[Composer ](https://getcomposer.org/download/)Laravel
