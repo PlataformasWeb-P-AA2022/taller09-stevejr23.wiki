@@ -13,5 +13,5 @@ Dispone de una inmensa comunidad de usuarios en internet. | Extensa documentaci�
 ### Instalación: Su instalacion es simple en el símbolo del sistema con el siguiente comando: **pip install django**
 Una vez completada la instalación, puede verificar su instalación de Django ejecutando django-admin --version en el símbolo del sistema.
 ### Documentación 
-[web-django](https://docs.djangoproject.com/en/4.0/topics/install/#installing-official-release) 
-[ventajas y desventajas django](https://www.ilimit.com/blog/flask-vs-django/)
+* [web-django](https://docs.djangoproject.com/en/4.0/topics/install/#installing-official-release) 
+* [ventajas y desventajas django](https://www.ilimit.com/blog/flask-vs-django/)
