@@ -71,6 +71,6 @@ Combinado con ES6/7. | Requiere tiempo para dominarlo.
 Gran nivel de flexibilidad. |  
         
 ### ORM: Redux-ORM
-    Instalación: se lo puede instalar utilizando el sistema de gestión de paquetes de Node Js npm con el siguiente comando: npx create react app (nombreapp)
+### Instalación: se lo puede instalar utilizando el sistema de gestión de paquetes de Node Js npm con el siguiente comando: npx create react app (nombreapp)
 ### Documentación Oficial: https://es.reactjs.org/docs/getting-started.html
 
